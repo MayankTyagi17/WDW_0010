@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <a href="#main">Skip to main content</a><br>
+    <a href="#help">Home Help</a>
+
+    <main id="main">
+        <h1>Accessible Page</h1>
+        <form role="search" aria-label="Website search">
+            <label for="search">Search:</label>
+            <input type="search" id="search" name="q"
+                   aria-label="Enter search terms">
+            <button type="submit" aria-label="Submit search">Search</button>
+        </form>
+        <img src="logo.png" alt="College logo">
+    </main>
+    <p id="help">Help section</p>
+
+</body>
+</html>
